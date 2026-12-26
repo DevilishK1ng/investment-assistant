@@ -1,2516 +1,2516 @@
 ticker,price,rsi,signal
 MMM,"Ticker
-MMM   NaN
+MMM    186.99
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.94
+    41.9
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
 AOS,"Ticker
-AOS   NaN
+AOS    61.64
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    25.24
+    27.74
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
 ABT,"Ticker
-ABT   NaN
+ABT    108.03
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    59.59
+    62.63
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
 ABBV,"Ticker
-ABBV   NaN
+ABBV    292.62
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.24
+    55.4
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
 ACN,"Ticker
-ACN   NaN
+ACN    225.76
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    25.73
+    27.73
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
 ADBE,"Ticker
-ADBE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.26
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AMD,"Ticker
-AMD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    57.03
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AFL,"Ticker
-AFL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    26.49
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-A,"Ticker
-A   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.01
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-APD,"Ticker
-APD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    24.06
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ABNB,"Ticker
-ABNB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    54.33
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AKAM,"Ticker
-AKAM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    65.18
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ALB,"Ticker
-ALB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.19
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ALGN,"Ticker
-ALGN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.25
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ALLE,"Ticker
-ALLE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    27.75
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LNT,"Ticker
-LNT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    27.05
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ALL,"Ticker
-ALL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.8
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GOOGL,"Ticker
-GOOGL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.79
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GOOG,"Ticker
-GOOG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.6
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MO,"Ticker
-MO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.87
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AMZN,"Ticker
-AMZN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    71.38
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AMCR,"Ticker
-AMCR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    15.91
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AEE,"Ticker
-AEE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.2
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AEP,"Ticker
-AEP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.09
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AXP,"Ticker
-AXP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.84
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AIG,"Ticker
-AIG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.56
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AMT,"Ticker
-AMT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    79.36
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AWK,"Ticker
-AWK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.54
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AMP,"Ticker
-AMP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.36
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AME,"Ticker
-AME   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.57
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AMGN,"Ticker
-AMGN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.79
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-APH,"Ticker
-APH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    48.26
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ADI,"Ticker
-ADI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.47
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AON,"Ticker
-AON   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.05
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-APA,"Ticker
-APA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.04
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-APO,"Ticker
-APO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.45
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AAPL,"Ticker
-AAPL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.72
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AMAT,"Ticker
-AMAT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.67
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-APP,"Ticker
-APP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    87.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-APTV,"Ticker
-APTV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.76
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ACGL,"Ticker
-ACGL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.72
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ADM,"Ticker
-ADM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    18.14
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ARES,"Ticker
-ARES   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.25
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ANET,"Ticker
-ANET   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    76.03
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AJG,"Ticker
-AJG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.39
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AIZ,"Ticker
-AIZ   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.7
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-T,"Ticker
-T   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    70.13
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ATO,"Ticker
-ATO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.01
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ADSK,"Ticker
-ADSK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    24.37
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ADP,"Ticker
-ADP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.84
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AZO,"Ticker
-AZO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.72
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AVY,"Ticker
-AVY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    23.54
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AXON,"Ticker
-AXON   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    68.29
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BKR,"Ticker
-BKR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    47.52
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BALL,"Ticker
-BALL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.52
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BAC,"Ticker
-BAC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.75
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BAX,"Ticker
-BAX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    47.93
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BDX,"Ticker
-BDX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.54
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BRK-B,"Ticker
-BRK-B   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.78
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BBY,"Ticker
-BBY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    24.05
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BIIB,"Ticker
-BIIB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    48.73
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BLK,"Ticker
-BLK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    47.28
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BX,"Ticker
-BX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.7
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-XYZ,"Ticker
-XYZ   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.83
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BE,"Ticker
-BE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.98
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BNY,"Ticker
-BNY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.85
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BA,"Ticker
-BA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.91
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BKNG,"Ticker
-BKNG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.48
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BSX,"Ticker
-BSX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    60.46
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BMY,"Ticker
-BMY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    19.93
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-AVGO,"Ticker
-AVGO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    83.49
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BR,"Ticker
-BR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    76.35
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BRO,"Ticker
-BRO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.68
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BF-B,"Ticker
-BF-B   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    11.34
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BG,"Ticker
-BG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BXP,"Ticker
-BXP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.69
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CHRW,"Ticker
-CHRW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.37
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CDNS,"Ticker
-CDNS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    44.21
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CPT,"Ticker
-CPT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    58.95
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-COF,"Ticker
-COF   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.14
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CAH,"Ticker
-CAH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    66.71
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CCL,"Ticker
-CCL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    58.67
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CARR,"Ticker
-CARR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    23.14
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CVNA,"Ticker
-CVNA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    72.4
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CASY,"Ticker
-CASY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    73.43
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CAT,"Ticker
-CAT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.99
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CBOE,"Ticker
-CBOE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.29
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CBRE,"Ticker
-CBRE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.07
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CDW,"Ticker
-CDW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.05
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-COR,"Ticker
-COR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.5
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CNC,"Ticker
-CNC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.24
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CNP,"Ticker
-CNP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.87
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CF,"Ticker
-CF   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.78
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CRL,"Ticker
-CRL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.03
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SCHW,"Ticker
-SCHW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    66.09
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CHTR,"Ticker
-CHTR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    71.02
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LNG,"Ticker
-LNG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.14
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CVX,"Ticker
-CVX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    45.09
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CMG,"Ticker
-CMG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.82
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CB,"Ticker
-CB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.67
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CHD,"Ticker
-CHD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    22.28
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CIEN,"Ticker
-CIEN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    48.77
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CI,"Ticker
-CI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.13
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CINF,"Ticker
-CINF   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.78
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CTAS,"Ticker
-CTAS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    54.22
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CSCO,"Ticker
-CSCO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    82.27
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-C,"Ticker
-C   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.18
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CFG,"Ticker
-CFG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    29.9
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CLX,"Ticker
-CLX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    24.03
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CME,"Ticker
-CME   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.29
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CMS,"Ticker
-CMS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.51
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KO,"Ticker
-KO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.97
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CTSH,"Ticker
-CTSH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    24.22
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-COHR,"Ticker
-COHR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.93
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-COIN,"Ticker
-COIN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    57.12
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CL,"Ticker
-CL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    32.4
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CMCSA,"Ticker
-CMCSA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    68.48
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FIX,"Ticker
-FIX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.25
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-COP,"Ticker
-COP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.51
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ED,"Ticker
-ED   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.09
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-STZ,"Ticker
-STZ   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    19.9
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CEG,"Ticker
-CEG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    69.98
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-COO,"Ticker
-COO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    40.4
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CPRT,"Ticker
-CPRT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    91.86
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GLW,"Ticker
-GLW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    45.05
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CPAY,"Ticker
-CPAY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.14
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CSGP,"Ticker
-CSGP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.5
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-COST,"Ticker
-COST   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.66
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CRH,"Ticker
-CRH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.09
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CRWD,"Ticker
-CRWD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    44.8
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CCI,"Ticker
-CCI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    76.94
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CSX,"Ticker
-CSX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.04
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CMI,"Ticker
-CMI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.11
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CVS,"Ticker
-CVS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    23.81
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DHR,"Ticker
-DHR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.61
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DRI,"Ticker
-DRI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.24
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DDOG,"Ticker
-DDOG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    54.38
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DVA,"Ticker
-DVA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    45.51
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DECK,"Ticker
-DECK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.86
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DE,"Ticker
-DE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.92
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DELL,"Ticker
-DELL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.62
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DAL,"Ticker
-DAL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.45
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DVN,"Ticker
-DVN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    47.44
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DXCM,"Ticker
-DXCM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    77.84
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FANG,"Ticker
-FANG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.55
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DLR,"Ticker
-DLR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    57.81
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DG,"Ticker
-DG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    56.01
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DLTR,"Ticker
-DLTR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.0
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-D,"Ticker
-D   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.51
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DPZ,"Ticker
-DPZ   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    68.25
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DASH,"Ticker
-DASH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.4
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DOV,"Ticker
-DOV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.78
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DOW,"Ticker
-DOW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    19.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DHI,"Ticker
-DHI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    21.23
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DTE,"Ticker
-DTE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    47.89
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DUK,"Ticker
-DUK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.79
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DD,"Ticker
-DD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.9
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ETN,"Ticker
-ETN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.51
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EBAY,"Ticker
-EBAY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.84
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ECHO,"Ticker
-ECHO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    79.41
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ECL,"Ticker
-ECL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.45
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EIX,"Ticker
-EIX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.95
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EW,"Ticker
-EW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.15
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ELV,"Ticker
-ELV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    45.98
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EME,"Ticker
-EME   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    56.73
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EMR,"Ticker
-EMR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.34
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ETR,"Ticker
-ETR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.13
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EOG,"Ticker
-EOG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.85
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EQT,"Ticker
-EQT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    40.98
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EFX,"Ticker
-EFX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.37
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EQIX,"Ticker
-EQIX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    63.19
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ERIE,"Ticker
-ERIE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    18.44
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ESS,"Ticker
-ESS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.68
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EL,"Ticker
-EL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.42
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EG,"Ticker
-EG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    29.42
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EVRG,"Ticker
-EVRG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.52
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-P,"Ticker
-P   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    75.5
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ES,"Ticker
-ES   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.36
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EXC,"Ticker
-EXC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    22.78
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EXE,"Ticker
-EXE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.57
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EXPE,"Ticker
-EXPE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.72
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EXPD,"Ticker
-EXPD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.28
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-EXR,"Ticker
-EXR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.97
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-XOM,"Ticker
-XOM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    44.89
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FFIV,"Ticker
-FFIV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    70.03
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FDS,"Ticker
-FDS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.81
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FICO,"Ticker
-FICO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.86
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FAST,"Ticker
-FAST   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.37
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FRT,"Ticker
-FRT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.68
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FDX,"Ticker
-FDX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.34
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FDXF,"Ticker
-FDXF   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.4
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FERG,"Ticker
-FERG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.61
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FIS,"Ticker
-FIS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.71
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FITB,"Ticker
-FITB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.35
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FSLR,"Ticker
-FSLR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.34
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FE,"Ticker
-FE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.41
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FISV,"Ticker
-FISV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.65
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FLEX,"Ticker
-FLEX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    64.56
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-F,"Ticker
-F   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    61.69
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FTNT,"Ticker
-FTNT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    63.79
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FTV,"Ticker
-FTV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    32.97
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FOXA,"Ticker
-FOXA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    71.43
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FOX,"Ticker
-FOX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    68.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-BEN,"Ticker
-BEN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-FCX,"Ticker
-FCX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.07
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GRMN,"Ticker
-GRMN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.46
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IT,"Ticker
-IT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.65
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GE,"Ticker
-GE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    59.21
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GEHC,"Ticker
-GEHC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.87
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GEV,"Ticker
-GEV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.0
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GEN,"Ticker
-GEN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.71
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GNRC,"Ticker
-GNRC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    48.64
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GD,"Ticker
-GD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.93
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GIS,"Ticker
-GIS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    17.79
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GM,"Ticker
-GM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    63.96
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GPC,"Ticker
-GPC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.2
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GILD,"Ticker
-GILD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.11
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GPN,"Ticker
-GPN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.02
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GL,"Ticker
-GL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    19.66
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GDDY,"Ticker
-GDDY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    54.65
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GS,"Ticker
-GS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    48.65
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HAL,"Ticker
-HAL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.67
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HIG,"Ticker
-HIG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.71
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HAS,"Ticker
-HAS   NaN
+ADBE    209.3
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
     41.89
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HCA,"Ticker
-HCA   NaN
+AMD,"Ticker
+AMD    481.1
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    75.82
+    55.63
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DOC,"Ticker
-DOC   NaN
+AFL,"Ticker
+AFL    116.3
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.41
+    30.39
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HSIC,"Ticker
-HSIC   NaN
+A,"Ticker
+A    185.35
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.6
+    51.7
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HSY,"Ticker
-HSY   NaN
+APD,"Ticker
+APD    296.16
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.25
+    28.06
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HPE,"Ticker
-HPE   NaN
+ABNB,"Ticker
+ABNB    184.62
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    59.85
+    55.57
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HLT,"Ticker
-HLT   NaN
+AKAM,"Ticker
+AKAM    118.59
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    22.92
+    66.49
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HD,"Ticker
-HD   NaN
+ALB,"Ticker
+ALB    82.71
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    22.72
+    46.57
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HONA,"Ticker
-HONA   NaN
+ALGN,"Ticker
+ALGN    147.23
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    62.36
+    36.97
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HON,"Ticker
-HON   NaN
+ALLE,"Ticker
+ALLE    182.76
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.0
+    32.81
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HRL,"Ticker
-HRL   NaN
+LNT,"Ticker
+LNT    71.31
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    23.84
+    35.5
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HST,"Ticker
-HST   NaN
+ALL,"Ticker
+ALL    264.27
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    24.57
+    46.37
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HWM,"Ticker
-HWM   NaN
+GOOGL,"Ticker
+GOOGL    292.91
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    67.16
+    56.5
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HPQ,"Ticker
-HPQ   NaN
+GOOG,"Ticker
+GOOG    289.2
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    54.63
+    56.52
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HUBB,"Ticker
-HUBB   NaN
+MO,"Ticker
+MO    77.42
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.08
+    41.98
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HUM,"Ticker
-HUM   NaN
+AMZN,"Ticker
+AMZN    274.21
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.89
+    72.0
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HBAN,"Ticker
-HBAN   NaN
+AMCR,"Ticker
+AMCR    41.39
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.88
+    20.62
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HII,"Ticker
-HII   NaN
+AEE,"Ticker
+AEE    109.73
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.05
+    39.13
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IBM,"Ticker
-IBM   NaN
+AEP,"Ticker
+AEP    126.73
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    58.11
+    42.84
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IEX,"Ticker
-IEX   NaN
+AXP,"Ticker
+AXP    306.66
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    40.67
+    47.6
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IDXX,"Ticker
-IDXX   NaN
+AIG,"Ticker
+AIG    77.43
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.15
+    41.22
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ITW,"Ticker
-ITW   NaN
+AMT,"Ticker
+AMT    204.29
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.34
+    81.84
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ILMN,"Ticker
-ILMN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    65.93
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-INCY,"Ticker
-INCY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.36
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IR,"Ticker
-IR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.06
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PODD,"Ticker
-PODD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    61.23
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-INTC,"Ticker
-INTC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.01
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IBKR,"Ticker
-IBKR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    67.7
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ICE,"Ticker
-ICE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    58.87
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IFF,"Ticker
-IFF   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    23.18
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IP,"Ticker
-IP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.17
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-INTU,"Ticker
-INTU   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.95
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ISRG,"Ticker
-ISRG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    57.88
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IVZ,"Ticker
-IVZ   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-INVH,"Ticker
-INVH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.0
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IQV,"Ticker
-IQV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    60.66
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-IRM,"Ticker
-IRM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    74.48
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-JBHT,"Ticker
-JBHT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.67
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-JBL,"Ticker
-JBL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    73.04
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-JKHY,"Ticker
-JKHY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.89
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-J,"Ticker
-J   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.01
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-JNJ,"Ticker
-JNJ   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    24.04
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-JCI,"Ticker
-JCI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    48.0
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-JPM,"Ticker
-JPM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    40.84
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KDP,"Ticker
-KDP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.7
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KEY,"Ticker
-KEY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.55
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KEYS,"Ticker
-KEYS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    61.64
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KMB,"Ticker
-KMB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    14.83
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KIM,"Ticker
-KIM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.9
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KMI,"Ticker
-KMI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.12
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KKR,"Ticker
-KKR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.44
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KLAC,"Ticker
-KLAC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.33
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KHC,"Ticker
-KHC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.76
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-KR,"Ticker
-KR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.47
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LHX,"Ticker
-LHX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.24
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LH,"Ticker
-LH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.4
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LRCX,"Ticker
-LRCX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.4
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LVS,"Ticker
-LVS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.1
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LDOS,"Ticker
-LDOS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    48.39
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LEN,"Ticker
-LEN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    15.08
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LII,"Ticker
-LII   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.26
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LLY,"Ticker
-LLY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    16.85
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LIN,"Ticker
-LIN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.77
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LYV,"Ticker
-LYV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    60.21
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LMT,"Ticker
-LMT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-L,"Ticker
-L   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.6
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LOW,"Ticker
-LOW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    24.38
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LULU,"Ticker
-LULU   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.93
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LITE,"Ticker
-LITE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    60.65
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LYB,"Ticker
-LYB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    18.03
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MTB,"Ticker
-MTB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    23.06
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MPC,"Ticker
-MPC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.08
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MAR,"Ticker
-MAR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.78
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MRSH,"Ticker
-MRSH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.2
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MLM,"Ticker
-MLM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.23
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MRVL,"Ticker
-MRVL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    58.62
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MAS,"Ticker
-MAS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    9.24
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MA,"Ticker
-MA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.3
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MKC,"Ticker
-MKC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    40.33
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MCD,"Ticker
-MCD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.42
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MCK,"Ticker
-MCK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    54.65
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MDT,"Ticker
-MDT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.03
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MRK,"Ticker
-MRK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.26
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-META,"Ticker
-META   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    77.72
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MET,"Ticker
-MET   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.96
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MTD,"Ticker
-MTD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.92
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MGM,"Ticker
-MGM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.8
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MCHP,"Ticker
-MCHP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    58.61
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MU,"Ticker
-MU   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.01
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MSFT,"Ticker
-MSFT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    54.28
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MAA,"Ticker
-MAA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    61.38
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MRNA,"Ticker
-MRNA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.25
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MDLZ,"Ticker
-MDLZ   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.03
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MPWR,"Ticker
-MPWR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    57.5
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MNST,"Ticker
-MNST   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    44.22
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MCO,"Ticker
-MCO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    44.49
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MS,"Ticker
-MS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    45.77
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MSI,"Ticker
-MSI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.26
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-MSCI,"Ticker
-MSCI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.5
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NDAQ,"Ticker
-NDAQ   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    58.48
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NTAP,"Ticker
-NTAP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    73.84
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NFLX,"Ticker
-NFLX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    75.24
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NEM,"Ticker
-NEM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.51
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NWSA,"Ticker
-NWSA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    56.85
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NWS,"Ticker
-NWS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    59.83
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NEE,"Ticker
-NEE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.04
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NKE,"Ticker
-NKE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.28
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NI,"Ticker
-NI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.87
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NDSN,"Ticker
-NDSN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.13
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NSC,"Ticker
-NSC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.09
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NTRS,"Ticker
-NTRS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.12
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NOC,"Ticker
-NOC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    45.57
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NCLH,"Ticker
-NCLH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    48.75
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NRG,"Ticker
-NRG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    68.13
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NUE,"Ticker
-NUE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.95
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NVDA,"Ticker
-NVDA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.56
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NVR,"Ticker
-NVR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    17.8
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NXPI,"Ticker
-NXPI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.22
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ORLY,"Ticker
-ORLY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.62
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-OXY,"Ticker
-OXY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.69
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-OKTA,"Ticker
-OKTA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.36
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ODFL,"Ticker
-ODFL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.91
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-OMC,"Ticker
-OMC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    40.62
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ON,"Ticker
-ON   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    54.77
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-OKE,"Ticker
-OKE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.88
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ORCL,"Ticker
-ORCL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    77.26
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-OTIS,"Ticker
-OTIS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    21.31
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PCAR,"Ticker
-PCAR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.01
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PKG,"Ticker
-PKG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    18.87
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PLTR,"Ticker
-PLTR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    75.67
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PANW,"Ticker
-PANW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    60.94
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PH,"Ticker
-PH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.01
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PAYX,"Ticker
-PAYX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.58
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PYPL,"Ticker
-PYPL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    44.73
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PNR,"Ticker
-PNR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    27.75
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PEP,"Ticker
-PEP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PFE,"Ticker
-PFE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    26.6
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PCG,"Ticker
-PCG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.64
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PM,"Ticker
-PM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.93
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PSX,"Ticker
-PSX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.93
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PNW,"Ticker
-PNW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    25.87
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PNC,"Ticker
-PNC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.14
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PPG,"Ticker
-PPG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.46
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PPL,"Ticker
-PPL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    22.24
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PFG,"Ticker
-PFG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    32.75
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PG,"Ticker
-PG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    47.31
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PGR,"Ticker
-PGR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.53
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PLD,"Ticker
-PLD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    65.15
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PRU,"Ticker
-PRU   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.29
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PTC,"Ticker
-PTC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.24
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PEG,"Ticker
-PEG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.9
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PSA,"Ticker
-PSA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.31
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PHM,"Ticker
-PHM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    23.82
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-Q,"Ticker
-Q   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.48
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-QCOM,"Ticker
-QCOM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.69
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-PWR,"Ticker
-PWR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.42
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DGX,"Ticker
-DGX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.24
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-RL,"Ticker
-RL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-RJF,"Ticker
-RJF   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.88
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-RDDT,"Ticker
-RDDT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    82.96
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-O,"Ticker
-O   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.6
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-REG,"Ticker
-REG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.86
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-REGN,"Ticker
-REGN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    59.03
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-RF,"Ticker
-RF   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    24.82
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-RSG,"Ticker
-RSG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.44
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-RMD,"Ticker
-RMD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.6
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-RVTY,"Ticker
-RVTY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.6
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-HOOD,"Ticker
-HOOD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    62.16
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-RKT,"Ticker
-RKT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.92
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ROK,"Ticker
-ROK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.15
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ROIV,"Ticker
-ROIV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    29.83
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ROL,"Ticker
-ROL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    57.81
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ROP,"Ticker
-ROP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    17.33
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ROST,"Ticker
-ROST   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.77
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-RCL,"Ticker
-RCL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.1
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-RTX,"Ticker
-RTX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.21
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SPGI,"Ticker
-SPGI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-CRM,"Ticker
-CRM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    15.95
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SNDK,"Ticker
-SNDK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.2
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SBAC,"Ticker
-SBAC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    63.14
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SLB,"Ticker
-SLB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.53
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-STX,"Ticker
-STX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    60.25
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SRE,"Ticker
-SRE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    40.07
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-NOW,"Ticker
-NOW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.93
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SN,"Ticker
-SN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.82
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SHW,"Ticker
-SHW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.41
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SPG,"Ticker
-SPG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.41
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SKYD,"Ticker
-SKYD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    84.85
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SWKS,"Ticker
-SWKS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.36
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SJM,"Ticker
-SJM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    27.56
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SW,"Ticker
-SW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.23
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SNA,"Ticker
-SNA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.24
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SOLV,"Ticker
-SOLV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    58.14
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SO,"Ticker
-SO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.62
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-LUV,"Ticker
-LUV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.92
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SWK,"Ticker
-SWK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    32.79
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SBUX,"Ticker
-SBUX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.96
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-STT,"Ticker
-STT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.39
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-STLD,"Ticker
-STLD   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    41.05
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-STE,"Ticker
-STE   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.13
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SYK,"Ticker
-SYK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    26.13
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SMCI,"Ticker
-SMCI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    60.44
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SYF,"Ticker
-SYF   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.25
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SNPS,"Ticker
-SNPS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    53.91
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-SYY,"Ticker
-SYY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    31.16
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TMUS,"Ticker
-TMUS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    52.12
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TROW,"Ticker
-TROW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    21.01
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TTWO,"Ticker
-TTWO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.29
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TPR,"Ticker
-TPR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.62
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TRGP,"Ticker
-TRGP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.27
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TGT,"Ticker
-TGT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    29.18
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TEL,"Ticker
-TEL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    51.53
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TDY,"Ticker
-TDY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    48.41
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TER,"Ticker
-TER   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.51
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TSLA,"Ticker
-TSLA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    42.94
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TXN,"Ticker
-TXN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.41
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TPL,"Ticker
-TPL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    47.49
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TXT,"Ticker
-TXT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    47.28
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TMO,"Ticker
-TMO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.72
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TJX,"Ticker
-TJX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.2
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TKO,"Ticker
-TKO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    66.91
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TSCO,"Ticker
-TSCO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.96
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TT,"Ticker
-TT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.41
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TDG,"Ticker
-TDG   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    64.52
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TRV,"Ticker
-TRV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    27.25
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TRMB,"Ticker
-TRMB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    60.14
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TFC,"Ticker
-TFC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.37
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TWLO,"Ticker
-TWLO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.95
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TYL,"Ticker
-TYL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.6
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-TSN,"Ticker
-TSN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-USB,"Ticker
-USB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    28.64
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-UBER,"Ticker
-UBER   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.19
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-UDR,"Ticker
-UDR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    62.0
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ULTA,"Ticker
-ULTA   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    30.21
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-UNP,"Ticker
-UNP   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.73
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-UAL,"Ticker
-UAL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.41
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-UPS,"Ticker
-UPS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.9
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-URI,"Ticker
-URI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    49.02
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-UNH,"Ticker
-UNH   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.36
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-UHS,"Ticker
-UHS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    79.51
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VLO,"Ticker
-VLO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    57.58
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VEEV,"Ticker
-VEEV   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    47.01
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VTR,"Ticker
-VTR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    55.19
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VLTO,"Ticker
-VLTO   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    32.46
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VRSN,"Ticker
-VRSN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    50.56
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VRSK,"Ticker
-VRSK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    67.97
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VZ,"Ticker
-VZ   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    69.79
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VRTX,"Ticker
-VRTX   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    33.53
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VRT,"Ticker
-VRT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    47.54
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VTRS,"Ticker
-VTRS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.49
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VICI,"Ticker
-VICI   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    40.31
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-V,"Ticker
-V   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    58.88
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VST,"Ticker
-VST   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    71.81
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VMRK,"Ticker
-VMRK   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    62.47
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VMC,"Ticker
-VMC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.49
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-VYLR,"Ticker
-VYLR   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    35.8
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WRB,"Ticker
-WRB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.23
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-GWW,"Ticker
-GWW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    32.62
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WAB,"Ticker
-WAB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.86
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WMT,"Ticker
-WMT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.28
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-DIS,"Ticker
-DIS   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    65.78
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WM,"Ticker
-WM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    34.51
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WAT,"Ticker
-WAT   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    46.84
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WEC,"Ticker
-WEC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    36.85
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WFC,"Ticker
-WFC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    45.74
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WELL,"Ticker
-WELL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    68.9
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WST,"Ticker
-WST   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    60.85
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WDC,"Ticker
-WDC   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    62.9
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WY,"Ticker
-WY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    38.15
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WSM,"Ticker
-WSM   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    29.47
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WMB,"Ticker
-WMB   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    54.5
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WTW,"Ticker
-WTW   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    44.53
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WDAY,"Ticker
-WDAY   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    32.89
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-WYNN,"Ticker
-WYNN   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    37.23
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-XEL,"Ticker
-XEL   NaN
-Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    39.27
-Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-XYL,"Ticker
-XYL   NaN
+AWK,"Ticker
+AWK    153.79
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
     40.96
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-YUM,"Ticker
-YUM   NaN
+AMP,"Ticker
+AMP    484.98
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    43.63
+    41.72
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ZBRA,"Ticker
-ZBRA   NaN
+AME,"Ticker
+AME    241.45
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    44.65
+    49.93
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ZBH,"Ticker
-ZBH   NaN
+AMGN,"Ticker
+AMGN    476.44
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.41
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+APH,"Ticker
+APH    78.47
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.59
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ADI,"Ticker
+ADI    359.32
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.04
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+AON,"Ticker
+AON    328.8
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.81
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+APA,"Ticker
+APA    41.91
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.87
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+APO,"Ticker
+APO    116.71
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.53
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+AAPL,"Ticker
+AAPL    345.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.82
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+AMAT,"Ticker
+AMAT    297.52
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.4
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+APP,"Ticker
+APP    505.65
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    88.47
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+APTV,"Ticker
+APTV    37.58
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.11
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ACGL,"Ticker
+ACGL    103.32
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.07
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ADM,"Ticker
+ADM    61.89
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    23.76
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ARES,"Ticker
+ARES    132.31
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.75
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ANET,"Ticker
+ANET    234.54
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    76.93
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+AJG,"Ticker
+AJG    286.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.89
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+AIZ,"Ticker
+AIZ    305.41
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    34.38
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+T,"Ticker
+T    24.44
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    72.38
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ATO,"Ticker
+ATO    166.95
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.05
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ADSK,"Ticker
+ADSK    218.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    28.41
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ADP,"Ticker
+ADP    317.59
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.38
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+AZO,"Ticker
+AZO    3055.06
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.89
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+AVY,"Ticker
+AVY    176.04
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    30.57
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+AXON,"Ticker
+AXON    440.53
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    71.36
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BKR,"Ticker
+BKR    48.82
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.66
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BALL,"Ticker
+BALL    64.78
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    38.94
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BAC,"Ticker
+BAC    47.45
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.93
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BAX,"Ticker
+BAX    26.43
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.31
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BDX,"Ticker
+BDX    212.41
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.4
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BRK-B,"Ticker
+BRK-B    587.84
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.55
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BBY,"Ticker
+BBY    92.65
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    24.63
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BIIB,"Ticker
+BIIB    304.43
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.64
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BLK,"Ticker
+BLK    1142.03
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    50.86
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BX,"Ticker
+BX    115.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    38.79
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+XYZ,"Ticker
+XYZ    74.35
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.29
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BE,"Ticker
+BE    212.42
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.56
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BNY,"Ticker
+BNY    142.04
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.3
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BA,"Ticker
+BA    162.22
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.72
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BKNG,"Ticker
+BKNG    153.0
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.64
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BSX,"Ticker
+BSX    47.05
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    63.03
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BMY,"Ticker
+BMY    56.53
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    22.22
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+AVGO,"Ticker
+AVGO    398.38
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    82.64
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BR,"Ticker
+BR    198.3
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    77.25
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BRO,"Ticker
+BRO    74.2
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.99
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BF-B,"Ticker
+BF-B    27.75
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    19.98
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BG,"Ticker
+BG    87.81
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.71
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BXP,"Ticker
+BXP    63.85
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    55.45
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CHRW,"Ticker
+CHRW    147.33
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    50.32
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CDNS,"Ticker
+CDNS    279.62
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.64
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CPT,"Ticker
+CPT    101.76
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    64.52
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+COF,"Ticker
+COF    171.88
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.74
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CAH,"Ticker
+CAH    278.85
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    67.71
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CCL,"Ticker
+CCL    30.51
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    59.23
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CARR,"Ticker
+CARR    50.98
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    26.18
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CVNA,"Ticker
+CVNA    80.65
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    69.26
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CASY,"Ticker
+CASY    783.73
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    69.41
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CAT,"Ticker
+CAT    588.78
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    50.73
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CBOE,"Ticker
+CBOE    373.37
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.47
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CBRE,"Ticker
+CBRE    139.8
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.35
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CDW,"Ticker
+CDW    188.06
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.52
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+COR,"Ticker
+COR    363.28
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    55.09
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CNC,"Ticker
+CNC    64.35
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.48
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CNP,"Ticker
+CNP    40.84
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.93
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CF,"Ticker
+CF    110.72
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    31.83
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CRL,"Ticker
+CRL    360.28
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.11
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SCHW,"Ticker
+SCHW    95.54
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    66.51
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CHTR,"Ticker
+CHTR    184.47
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    73.09
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LNG,"Ticker
+LNG    314.6
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.74
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CVX,"Ticker
+CVX    209.73
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.78
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CMG,"Ticker
+CMG    37.17
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.38
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CB,"Ticker
+CB    362.98
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.44
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CHD,"Ticker
+CHD    110.75
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    27.78
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CIEN,"Ticker
+CIEN    267.35
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.54
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CI,"Ticker
+CI    264.71
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.86
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CINF,"Ticker
+CINF    180.55
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.0
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CTAS,"Ticker
+CTAS    228.32
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.33
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CSCO,"Ticker
+CSCO    133.23
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    83.34
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+C,"Ticker
+C    112.22
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.43
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CFG,"Ticker
+CFG    55.92
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    34.01
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CLX,"Ticker
+CLX    105.84
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    32.38
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CME,"Ticker
+CME    321.96
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    55.41
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CMS,"Ticker
+CMS    70.95
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.99
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KO,"Ticker
+KO    94.07
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.78
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CTSH,"Ticker
+CTSH    60.64
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    29.53
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+COHR,"Ticker
+COHR    257.4
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.33
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+COIN,"Ticker
+COIN    101.72
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    59.99
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CL,"Ticker
+CL    96.31
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.85
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CMCSA,"Ticker
+CMCSA    27.36
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    69.58
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FIX,"Ticker
+FIX    1191.33
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.03
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+COP,"Ticker
+COP    136.24
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.12
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ED,"Ticker
+ED    118.09
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.3
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+STZ,"Ticker
+STZ    133.89
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    19.22
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CEG,"Ticker
+CEG    280.65
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    69.16
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+COO,"Ticker
+COO    59.07
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.12
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CPRT,"Ticker
+CPRT    34.14
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    92.23
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GLW,"Ticker
+GLW    107.11
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.85
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CPAY,"Ticker
+CPAY    470.85
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    52.7
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CSGP,"Ticker
+CSGP    32.16
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.1
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+COST,"Ticker
+COST    1051.81
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    32.98
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CRH,"Ticker
+CRH    88.5
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.19
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CRWD,"Ticker
+CRWD    259.64
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.21
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CCI,"Ticker
+CCI    91.89
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    79.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CSX,"Ticker
+CSX    49.51
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.45
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CMI,"Ticker
+CMI    456.52
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    57.34
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CVS,"Ticker
+CVS    80.43
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    29.78
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DHR,"Ticker
+DHR    239.49
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.59
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DRI,"Ticker
+DRI    244.86
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.92
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DDOG,"Ticker
+DDOG    196.83
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    55.12
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DVA,"Ticker
+DVA    165.17
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.39
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DECK,"Ticker
+DECK    76.37
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.05
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DE,"Ticker
+DE    641.24
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
     38.5
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
-ZTS,"Ticker
-ZTS   NaN
+DELL,"Ticker
+DELL    369.71
 Name: 2026-12-24 00:00:00, dtype: float64","Ticker
-    54.24
+    54.0
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DAL,"Ticker
+DAL    84.25
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.74
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DVN,"Ticker
+DVN    43.59
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    52.09
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DXCM,"Ticker
+DXCM    81.62
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    79.35
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FANG,"Ticker
+FANG    174.95
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.25
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DLR,"Ticker
+DLR    174.65
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.83
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DG,"Ticker
+DG    139.51
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.08
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DLTR,"Ticker
+DLTR    147.31
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.07
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+D,"Ticker
+D    66.98
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.54
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DPZ,"Ticker
+DPZ    378.61
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    72.24
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DASH,"Ticker
+DASH    177.34
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.06
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DOV,"Ticker
+DOV    196.19
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    30.3
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DOW,"Ticker
+DOW    26.06
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    23.84
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DHI,"Ticker
+DHI    131.49
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    21.84
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DTE,"Ticker
+DTE    137.79
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    52.94
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DUK,"Ticker
+DUK    129.14
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    38.75
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DD,"Ticker
+DD    151.87
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.3
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ETN,"Ticker
+ETN    335.28
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.23
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EBAY,"Ticker
+EBAY    98.54
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    34.37
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ECHO,"Ticker
+ECHO    102.89
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    78.82
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ECL,"Ticker
+ECL    306.82
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.8
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EIX,"Ticker
+EIX    64.84
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    52.3
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EW,"Ticker
+EW    106.12
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.74
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ELV,"Ticker
+ELV    387.53
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.02
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EME,"Ticker
+EME    690.09
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.1
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EMR,"Ticker
+EMR    164.39
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.33
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ETR,"Ticker
+ETR    106.73
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.46
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EOG,"Ticker
+EOG    147.72
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.37
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EQT,"Ticker
+EQT    48.75
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.64
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EFX,"Ticker
+EFX    173.16
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.35
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EQIX,"Ticker
+EQIX    1072.96
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    65.32
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ERIE,"Ticker
+ERIE    254.04
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    24.15
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ESS,"Ticker
+ESS    282.1
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    59.94
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EL,"Ticker
+EL    104.07
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    30.32
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EG,"Ticker
+EG    403.25
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.11
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EVRG,"Ticker
+EVRG    84.62
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.98
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+P,"Ticker
+P    140.69
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    76.19
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ES,"Ticker
+ES    70.31
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.97
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EXC,"Ticker
+EXC    44.05
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    28.92
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EXE,"Ticker
+EXE    86.14
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.28
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EXPE,"Ticker
+EXPE    235.88
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.04
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EXPD,"Ticker
+EXPD    202.91
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.05
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+EXR,"Ticker
+EXR    159.13
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.31
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+XOM,"Ticker
+XOM    160.16
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FFIV,"Ticker
+FFIV    450.1
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    70.49
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FDS,"Ticker
+FDS    310.44
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.46
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FICO,"Ticker
+FICO    635.17
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.01
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FAST,"Ticker
+FAST    52.43
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.08
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FRT,"Ticker
+FRT    110.4
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.71
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FDX,"Ticker
+FDX    311.5
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    38.67
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FDXF,"Ticker
+FDXF    124.74
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.36
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FERG,"Ticker
+FERG    241.89
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    34.28
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FIS,"Ticker
+FIS    25.01
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.83
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FITB,"Ticker
+FITB    47.27
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    34.86
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FSLR,"Ticker
+FSLR    149.78
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    50.15
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FE,"Ticker
+FE    45.8
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.29
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FISV,"Ticker
+FISV    50.65
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.0
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FLEX,"Ticker
+FLEX    85.31
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    64.6
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+F,"Ticker
+F    12.75
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    63.9
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FTNT,"Ticker
+FTNT    202.14
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    65.04
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FTV,"Ticker
+FTV    65.05
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.15
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FOXA,"Ticker
+FOXA    74.13
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    74.74
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FOX,"Ticker
+FOX    66.17
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    71.93
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+BEN,"Ticker
+BEN    31.39
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    30.27
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+FCX,"Ticker
+FCX    51.18
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.08
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GRMN,"Ticker
+GRMN    285.71
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.32
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IT,"Ticker
+IT    175.25
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.99
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GE,"Ticker
+GE    360.12
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    60.73
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GEHC,"Ticker
+GEHC    79.63
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    34.56
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GEV,"Ticker
+GEV    813.74
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.81
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GEN,"Ticker
+GEN    32.82
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.72
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GNRC,"Ticker
+GNRC    239.55
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    55.77
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GD,"Ticker
+GD    381.32
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.79
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GIS,"Ticker
+GIS    30.93
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    27.53
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GM,"Ticker
+GM    91.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    65.6
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GPC,"Ticker
+GPC    119.51
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    38.85
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GILD,"Ticker
+GILD    163.33
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.11
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GPN,"Ticker
+GPN    90.33
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.86
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GL,"Ticker
+GL    142.88
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    23.66
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GDDY,"Ticker
+GDDY    105.16
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.63
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GS,"Ticker
+GS    819.19
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.89
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HAL,"Ticker
+HAL    31.01
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HIG,"Ticker
+HIG    129.28
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.28
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HAS,"Ticker
+HAS    107.53
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.04
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HCA,"Ticker
+HCA    515.47
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    77.59
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DOC,"Ticker
+DOC    20.99
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.55
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HSIC,"Ticker
+HSIC    86.53
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    57.93
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HSY,"Ticker
+HSY    174.74
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.26
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HPE,"Ticker
+HPE    50.92
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    61.73
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HLT,"Ticker
+HLT    357.28
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.65
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HD,"Ticker
+HD    332.4
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    24.33
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HONA,"Ticker
+HONA    174.0
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    63.14
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HON,"Ticker
+HON    234.48
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.79
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HRL,"Ticker
+HRL    18.73
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    28.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HST,"Ticker
+HST    23.99
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    24.22
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HWM,"Ticker
+HWM    249.84
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    68.43
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HPQ,"Ticker
+HPQ    32.94
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.85
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HUBB,"Ticker
+HUBB    444.82
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    50.82
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HUM,"Ticker
+HUM    435.11
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.53
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HBAN,"Ticker
+HBAN    13.59
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.7
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HII,"Ticker
+HII    322.18
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.07
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IBM,"Ticker
+IBM    284.53
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    61.08
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IEX,"Ticker
+IEX    231.42
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.83
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IDXX,"Ticker
+IDXX    732.14
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.39
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ITW,"Ticker
+ITW    281.11
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.68
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ILMN,"Ticker
+ILMN    232.75
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    66.36
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+INCY,"Ticker
+INCY    114.94
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.73
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IR,"Ticker
+IR    85.41
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.62
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PODD,"Ticker
+PODD    143.9
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    63.17
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+INTC,"Ticker
+INTC    57.07
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.29
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IBKR,"Ticker
+IBKR    82.87
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    68.85
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ICE,"Ticker
+ICE    181.88
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    61.45
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IFF,"Ticker
+IFF    78.81
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    24.96
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IP,"Ticker
+IP    30.1
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    34.66
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+INTU,"Ticker
+INTU    284.41
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.58
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ISRG,"Ticker
+ISRG    438.28
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.91
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IVZ,"Ticker
+IVZ    28.3
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.96
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+INVH,"Ticker
+INVH    28.29
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    59.85
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IQV,"Ticker
+IQV    276.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    65.19
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+IRM,"Ticker
+IRM    115.56
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    75.06
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+JBHT,"Ticker
+JBHT    224.32
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.45
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+JBL,"Ticker
+JBL    300.94
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    72.04
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+JKHY,"Ticker
+JKHY    158.8
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.36
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+J,"Ticker
+J    147.57
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    32.64
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+JNJ,"Ticker
+JNJ    257.76
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    28.88
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+JCI,"Ticker
+JCI    142.37
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.55
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+JPM,"Ticker
+JPM    311.5
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.76
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KDP,"Ticker
+KDP    33.41
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.89
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KEY,"Ticker
+KEY    18.17
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    34.04
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KEYS,"Ticker
+KEYS    307.63
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.28
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KMB,"Ticker
+KMB    103.35
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    26.33
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KIM,"Ticker
+KIM    25.04
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.86
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KMI,"Ticker
+KMI    34.06
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.81
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KKR,"Ticker
+KKR    94.18
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.87
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KLAC,"Ticker
+KLAC    138.6
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.04
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KHC,"Ticker
+KHC    24.57
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.29
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+KR,"Ticker
+KR    69.17
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.56
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LHX,"Ticker
+LHX    274.75
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    55.62
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LH,"Ticker
+LH    381.27
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.1
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LRCX,"Ticker
+LRCX    179.05
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.38
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LVS,"Ticker
+LVS    36.61
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.28
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LDOS,"Ticker
+LDOS    139.63
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.79
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LEN,"Ticker
+LEN    63.16
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    14.98
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LII,"Ticker
+LII    356.58
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.7
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LLY,"Ticker
+LLY    1349.81
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    27.31
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LIN,"Ticker
+LIN    508.25
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    34.47
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LYV,"Ticker
+LYV    197.5
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    63.08
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LMT,"Ticker
+LMT    624.79
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.89
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+L,"Ticker
+L    106.36
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    38.53
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LOW,"Ticker
+LOW    219.4
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    26.6
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LULU,"Ticker
+LULU    96.18
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.25
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LITE,"Ticker
+LITE    632.33
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.45
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LYB,"Ticker
+LYB    47.13
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    20.0
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MTB,"Ticker
+MTB    192.07
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    26.75
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MPC,"Ticker
+MPC    366.14
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.04
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MAR,"Ticker
+MAR    403.45
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.92
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MRSH,"Ticker
+MRSH    214.29
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.05
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MLM,"Ticker
+MLM    566.03
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.1
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MRVL,"Ticker
+MRVL    160.61
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    55.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MAS,"Ticker
+MAS    77.62
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    12.23
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MA,"Ticker
+MA    685.49
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    59.42
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MKC,"Ticker
+MKC    48.09
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.17
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MCD,"Ticker
+MCD    287.03
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.56
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MCK,"Ticker
+MCK    1092.86
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.68
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MDT,"Ticker
+MDT    94.26
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MRK,"Ticker
+MRK    138.86
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.6
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+META,"Ticker
+META    736.89
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    78.48
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MET,"Ticker
+MET    92.18
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.69
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MTD,"Ticker
+MTD    1692.52
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.56
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MGM,"Ticker
+MGM    33.26
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.71
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MCHP,"Ticker
+MCHP    67.3
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    59.34
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MU,"Ticker
+MU    760.19
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.69
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MSFT,"Ticker
+MSFT    466.63
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MAA,"Ticker
+MAA    123.54
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    66.82
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MRNA,"Ticker
+MRNA    250.86
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.49
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MDLZ,"Ticker
+MDLZ    63.89
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.58
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MPWR,"Ticker
+MPWR    1435.27
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.39
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MNST,"Ticker
+MNST    44.52
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.23
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MCO,"Ticker
+MCO    485.5
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.65
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MS,"Ticker
+MS    168.66
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.68
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MSI,"Ticker
+MSI    568.7
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    52.11
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+MSCI,"Ticker
+MSCI    654.05
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.5
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NDAQ,"Ticker
+NDAQ    115.11
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    60.43
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NTAP,"Ticker
+NTAP    206.18
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    75.14
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NFLX,"Ticker
+NFLX    65.59
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    76.7
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NEM,"Ticker
+NEM    108.69
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    38.73
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NWSA,"Ticker
+NWSA    26.87
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    59.38
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NWS,"Ticker
+NWS    30.42
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    62.72
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NEE,"Ticker
+NEE    83.95
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.06
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NKE,"Ticker
+NKE    33.29
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.32
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NI,"Ticker
+NI    43.65
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.48
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NDSN,"Ticker
+NDSN    326.45
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.71
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NSC,"Ticker
+NSC    332.45
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.01
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NTRS,"Ticker
+NTRS    156.54
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    32.72
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NOC,"Ticker
+NOC    582.24
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.62
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NCLH,"Ticker
+NCLH    18.45
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.52
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NRG,"Ticker
+NRG    109.45
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    68.92
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NUE,"Ticker
+NUE    275.76
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.07
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NVDA,"Ticker
+NVDA    141.83
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    52.32
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NVR,"Ticker
+NVR    4857.21
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    19.57
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NXPI,"Ticker
+NXPI    267.52
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.99
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ORLY,"Ticker
+ORLY    89.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.47
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+OXY,"Ticker
+OXY    52.54
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.75
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+OKTA,"Ticker
+OKTA    230.47
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.05
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ODFL,"Ticker
+ODFL    172.2
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.24
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+OMC,"Ticker
+OMC    91.25
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.28
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ON,"Ticker
+ON    68.99
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.19
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+OKE,"Ticker
+OKE    94.9
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.72
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ORCL,"Ticker
+ORCL    120.04
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    78.54
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+OTIS,"Ticker
+OTIS    71.34
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    22.57
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PCAR,"Ticker
+PCAR    107.53
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    38.54
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PKG,"Ticker
+PKG    232.89
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    26.04
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PLTR,"Ticker
+PLTR    208.16
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    75.81
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PANW,"Ticker
+PANW    500.95
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    62.14
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PH,"Ticker
+PH    955.7
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.47
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PAYX,"Ticker
+PAYX    112.92
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.03
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PYPL,"Ticker
+PYPL    57.17
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.47
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PNR,"Ticker
+PNR    66.57
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    32.15
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PEP,"Ticker
+PEP    141.93
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.3
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PFE,"Ticker
+PFE    26.71
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    30.13
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PCG,"Ticker
+PCG    15.01
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.79
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PM,"Ticker
+PM    184.37
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.71
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PSX,"Ticker
+PSX    252.81
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    50.98
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PNW,"Ticker
+PNW    99.77
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    30.88
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PNC,"Ticker
+PNC    203.0
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.04
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PPG,"Ticker
+PPG    116.98
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    31.41
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PPL,"Ticker
+PPL    33.46
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    26.34
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PFG,"Ticker
+PFG    99.48
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.68
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PG,"Ticker
+PG    176.49
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.99
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PGR,"Ticker
+PGR    230.46
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    52.38
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PLD,"Ticker
+PLD    133.04
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    68.08
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PRU,"Ticker
+PRU    111.3
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.85
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PTC,"Ticker
+PTC    196.94
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.28
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PEG,"Ticker
+PEG    75.58
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.98
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PSA,"Ticker
+PSA    327.18
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    38.18
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PHM,"Ticker
+PHM    113.93
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    26.09
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+Q,"Ticker
+Q    107.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.92
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+QCOM,"Ticker
+QCOM    164.86
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    52.17
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+PWR,"Ticker
+PWR    667.85
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.1
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DGX,"Ticker
+DGX    271.21
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+RL,"Ticker
+RL    380.82
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.81
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+RJF,"Ticker
+RJF    154.88
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.29
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+RDDT,"Ticker
+RDDT    115.27
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    82.39
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+O,"Ticker
+O    59.93
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.48
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+REG,"Ticker
+REG    73.57
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.75
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+REGN,"Ticker
+REGN    1049.51
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    60.82
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+RF,"Ticker
+RF    24.55
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    28.44
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+RSG,"Ticker
+RSG    248.44
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.86
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+RMD,"Ticker
+RMD    243.21
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    55.7
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+RVTY,"Ticker
+RVTY    158.55
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.98
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+HOOD,"Ticker
+HOOD    76.64
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    63.34
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+RKT,"Ticker
+RKT    15.64
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    55.36
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ROK,"Ticker
+ROK    404.33
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    50.97
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ROIV,"Ticker
+ROIV    43.62
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    32.45
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ROL,"Ticker
+ROL    38.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    59.84
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ROP,"Ticker
+ROP    452.13
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    23.32
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ROST,"Ticker
+ROST    193.74
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    34.17
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+RCL,"Ticker
+RCL    309.44
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.98
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+RTX,"Ticker
+RTX    211.38
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.0
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SPGI,"Ticker
+SPGI    470.15
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    50.62
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+CRM,"Ticker
+CRM    156.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    21.84
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SNDK,"Ticker
+SNDK    87.46
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.37
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SBAC,"Ticker
+SBAC    192.57
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    67.26
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SLB,"Ticker
+SLB    47.03
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.13
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+STX,"Ticker
+STX    601.03
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    59.28
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SRE,"Ticker
+SRE    79.34
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.76
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+NOW,"Ticker
+NOW    80.26
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.1
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SN,"Ticker
+SN    245.93
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.97
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SHW,"Ticker
+SHW    346.83
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.94
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SPG,"Ticker
+SPG    223.62
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.47
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SKYD,"Ticker
+SKYD    8.77
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    86.2
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SWKS,"Ticker
+SWKS    78.44
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.13
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SJM,"Ticker
+SJM    129.93
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.13
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SW,"Ticker
+SW    39.17
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.64
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SNA,"Ticker
+SNA    352.31
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.52
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SOLV,"Ticker
+SOLV    90.23
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    62.43
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SO,"Ticker
+SO    94.38
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.74
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+LUV,"Ticker
+LUV    43.65
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.45
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SWK,"Ticker
+SWK    102.17
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.09
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SBUX,"Ticker
+SBUX    106.66
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.56
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+STT,"Ticker
+STT    158.82
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.22
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+STLD,"Ticker
+STLD    222.76
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.41
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+STE,"Ticker
+STE    252.4
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.8
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SYK,"Ticker
+SYK    298.98
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    31.67
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SMCI,"Ticker
+SMCI    27.68
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    61.23
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SYF,"Ticker
+SYF    64.11
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.3
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SNPS,"Ticker
+SNPS    425.73
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.65
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+SYY,"Ticker
+SYY    78.58
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    32.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TMUS,"Ticker
+TMUS    172.89
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.88
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TROW,"Ticker
+TROW    95.12
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    26.49
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TTWO,"Ticker
+TTWO    211.25
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.27
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TPR,"Ticker
+TPR    129.87
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    52.34
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TRGP,"Ticker
+TRGP    316.52
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.22
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TGT,"Ticker
+TGT    157.95
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    27.49
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TEL,"Ticker
+TEL    220.36
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    53.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TDY,"Ticker
+TDY    667.25
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.36
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TER,"Ticker
+TER    220.35
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.47
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TSLA,"Ticker
+TSLA    393.52
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.76
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TXN,"Ticker
+TXN    293.69
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    55.4
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TPL,"Ticker
+TPL    279.17
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.67
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TXT,"Ticker
+TXT    82.41
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.34
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TMO,"Ticker
+TMO    728.27
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    58.53
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TJX,"Ticker
+TJX    139.58
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.37
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TKO,"Ticker
+TKO    227.05
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    68.96
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TSCO,"Ticker
+TSCO    36.53
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.52
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TT,"Ticker
+TT    397.33
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.35
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TDG,"Ticker
+TDG    1298.29
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    65.33
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TRV,"Ticker
+TRV    385.98
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    31.06
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TRMB,"Ticker
+TRMB    58.29
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    66.44
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TFC,"Ticker
+TFC    42.85
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    31.68
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TWLO,"Ticker
+TWLO    176.22
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.69
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TYL,"Ticker
+TYL    409.25
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.51
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+TSN,"Ticker
+TSN    63.68
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.14
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+USB,"Ticker
+USB    53.56
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    33.01
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+UBER,"Ticker
+UBER    61.67
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.88
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+UDR,"Ticker
+UDR    38.71
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    69.31
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ULTA,"Ticker
+ULTA    612.46
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    30.11
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+UNP,"Ticker
+UNP    290.1
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.48
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+UAL,"Ticker
+UAL    108.29
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    51.58
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+UPS,"Ticker
+UPS    115.13
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.41
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+URI,"Ticker
+URI    1139.31
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    50.24
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+UNH,"Ticker
+UNH    350.35
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.15
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+UHS,"Ticker
+UHS    198.05
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    81.15
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VLO,"Ticker
+VLO    365.52
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    56.19
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VEEV,"Ticker
+VEEV    274.38
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.6
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VTR,"Ticker
+VTR    93.13
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    60.76
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VLTO,"Ticker
+VLTO    117.65
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    39.5
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VRSN,"Ticker
+VRSN    342.37
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    54.07
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VRSK,"Ticker
+VRSK    215.45
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    70.94
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VZ,"Ticker
+VZ    51.29
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    71.78
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VRTX,"Ticker
+VRTX    525.41
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    36.13
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VRT,"Ticker
+VRT    185.55
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    46.83
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VTRS,"Ticker
+VTRS    19.58
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.57
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VICI,"Ticker
+VICI    24.09
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.76
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+V,"Ticker
+V    447.41
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    63.31
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VST,"Ticker
+VST    148.74
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    72.33
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VMRK,"Ticker
+VMRK    68.72
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    69.91
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VMC,"Ticker
+VMC    286.24
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.75
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+VYLR,"Ticker
+VYLR    67.68
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    37.07
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WRB,"Ticker
+WRB    74.86
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.15
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+GWW,"Ticker
+GWW    1433.16
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    35.43
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WAB,"Ticker
+WAB    290.83
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.57
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WMT,"Ticker
+WMT    124.71
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.47
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+DIS,"Ticker
+DIS    136.27
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    68.05
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WM,"Ticker
+WM    241.52
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    42.91
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WAT,"Ticker
+WAT    486.12
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    49.79
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WEC,"Ticker
+WEC    117.86
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.63
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WFC,"Ticker
+WFC    79.84
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    47.37
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WELL,"Ticker
+WELL    266.81
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    73.5
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WST,"Ticker
+WST    383.56
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    63.92
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WDC,"Ticker
+WDC    359.77
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    61.93
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WY,"Ticker
+WY    19.36
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.27
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WSM,"Ticker
+WSM    177.08
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    29.21
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WMB,"Ticker
+WMB    74.81
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    57.46
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WTW,"Ticker
+WTW    355.69
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    50.07
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WDAY,"Ticker
+WDAY    167.04
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    40.92
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+WYNN,"Ticker
+WYNN    80.87
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.34
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+XEL,"Ticker
+XEL    80.22
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    43.49
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+XYL,"Ticker
+XYL    98.51
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    44.79
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+YUM,"Ticker
+YUM    167.88
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    48.54
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ZBRA,"Ticker
+ZBRA    325.92
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    45.61
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ZBH,"Ticker
+ZBH    106.63
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    41.08
+Name: 2026-12-24 00:00:00, dtype: float64",HOLD
+ZTS,"Ticker
+ZTS    84.35
+Name: 2026-12-24 00:00:00, dtype: float64","Ticker
+    57.89
 Name: 2026-12-24 00:00:00, dtype: float64",HOLD
